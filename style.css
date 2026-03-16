@@ -1,0 +1,33 @@
+h1 {
+    text-align: center;
+}
+.inside_block {
+    border: black solid 3px;
+    height: 100px;
+    width: 100px;
+    padding: 20px;
+        display: flex;
+        justify-content: center;
+    margin: auto;
+    background-color: white;
+}
+.middle_block {
+    border: black solid 3px;
+    height: 300px;
+    width: 300px;
+    padding: 20px;
+        display: flex;
+        justify-content: center; 
+    margin: auto;
+    background-color: blue;
+}
+.outside_block {    
+    border: black solid 3px;
+    height: 500px;
+    width: 500px;
+    padding: 20px;
+        display: flex;
+        justify-content: center;
+    margin: auto;
+    background-color: red;
+}
